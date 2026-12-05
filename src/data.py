@@ -54,14 +54,6 @@ def summarize_missing(
     return summary.loc[summary["n_missing"] > 0]
 
 
-def select_complete_cases(
-    data: pd.DataFrame,
-    columns: list[str]
-) -> pd.DataFrame:
-    """Return rows with no missing values in the given columns."""
-    return data.dropna(subset=columns)
-
-
 def validate_data(
     data: pd.DataFrame
 ) -> None:
